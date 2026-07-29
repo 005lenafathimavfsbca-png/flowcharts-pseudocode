@@ -1,0 +1,148 @@
+1 . Check if its odd number or even number
+    Start
+    input a
+    if a mod 2 = 0
+    print 'even'
+    else
+    print 'odd'
+    End
+
+2. Check if its divisible by the other number
+
+    Start
+    input a , b
+    if a % b = 0
+    print 'a is divisible by not
+    else
+    print 'a is not divisible by n'
+    End
+
+3. Largest of two numbers
+
+    Start
+    input a , b
+    if a > b
+    print 'a is greater than b'
+    else
+    print 'b is greater than a'
+    End
+
+4. Find the average of n numbers
+    Start
+    input n, a
+    sum = n(n+1)/2
+    avg = sum / n
+    print avg
+    End
+
+5.Calculate student grade (>= 90 => A, >=80 => B, >=70 =>C, all other D).
+
+start
+input marks
+if marks >= 90
+    print "A"
+else if marks >= 80
+    print "B"
+else if marks >= 70
+    print "C"
+else
+    print "D"
+end
+
+
+6.Check voting eligibility.
+
+start
+input age
+if age >= 18
+    print "eligible"
+else
+    print "not eligible"
+end
+
+
+7.Find sum of first N natural numbers.
+
+start
+input n
+sum = (n + 1) / 2
+print sum
+end
+
+
+8.Print Multiplication table of a given number.
+
+start
+input n
+i = 1
+while i <= 10
+    print n * i
+    i = i + 1
+end
+
+
+9.Find factorial of a number.
+
+start
+input n
+fact = 1
+i = 1
+while i <= n
+    fact = fact * i
+    i = i + 1
+print fact
+end
+
+
+10.Find reverse of a string.
+
+start
+input str
+i = length(str) - 1
+reversestr = ""
+while i >= 0
+    reversestr = reversestr + str[i]
+    i = i - 1
+print reversestr
+end
+
+
+11.Find the sum of digits in a given number.
+
+start
+input n
+sum = 0
+while n > 0
+    digit = n % 10
+    sum = sum + digit
+    n = n / 10
+print sum
+end
+
+
+13.Display the appropriate action based on the traffic light colour.
+
+start
+input color
+if color = "red" then
+    print "stop"
+else if color = "yellow" then
+    print "get ready"
+else if color = "green" then
+    print "go"
+else
+    print "invalid color"
+end
+
+
+15.Find character count in a string.
+
+start
+input strg
+count = 0
+i = 0
+while i < length(strg)
+    count = count + 1
+    i = i + 1
+print count
+end
